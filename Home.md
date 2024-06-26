@@ -15,20 +15,9 @@ SDA | A4 [arduino] gpio104[esp8277] gpio21[esp32]
 <h3>Circuit Diagram</h3>
 Connect the components as shown below:
 
+![circuit](https://linuxhint.com/wp-content/uploads/2024/02/and-OLED-Display-10.png)
 
-lua
-Copy code
-           +-----------+                  +-----------+
-           |  OLED     |                  |  RTC      |
-           |           |                  |           |
-           |  VCC ---- 5V                 |  VCC ---- 5V
-           |  GND ---- GND                |  GND ---- GND
-           |  SCL ---- A5 (SCL)           |  SCL ---- A5 (SCL)
-           |  SDA ---- A4 (SDA)           |  SDA ---- A4 (SDA)
-           +-----------+                  +-----------+
-Ensure all connections are secure. If using a breadboard, connect the VCC and GND lines to the power rails for easier wiring.
-
-Final Setup
+<h4>Final Setup</h4>
 After connecting all components, upload the provided code to the Arduino. Open the Serial Monitor to set the initial time, and the current time and date should display on the OLED screen.
 
 <!--EndFragment-->
